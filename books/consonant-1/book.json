@@ -1,0 +1,295 @@
+{
+  "id": "consonant-1",
+  "title": "코끼리의 빨간 풍선",
+  "series": "자음편",
+  "level": 1,
+  "ages": "4~6세",
+  "cover": "1.webp",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "코끼리가 제일 처음 만난 친구는 누구였지?",
+      "page": 2
+    },
+    {
+      "text": "풍선은 어디에 걸려 있었어? 친구들은 어떻게 도와줬을까?",
+      "page": 7
+    },
+    {
+      "text": "친구가 도와주면 뭐라고 말하면 좋을까?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "코끼리가 쿵쿵쿵 신나게 걸어가요.",
+          "audio": "voice/p1-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "그때, 휘익! 바람이 불어서 빨간 풍선이 둥실둥실 날아갔어요.",
+          "audio": "voice/p1-1.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "내 풍선! 풍선아, 기다려!",
+          "audio": "voice/p1-2.mp3?v=6",
+          "bubble": {
+            "x": 24.6,
+            "y": 40.5,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 깜짝 놀라 풍선을 따라 달려갔어요.",
+          "audio": "voice/p1-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "풍선을 따라가던 코끼리는 키 큰 기린을 만났어요.",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "기린아, 기린아! 내 풍선 봤어?",
+          "audio": "voice/p2-1.mp3?v=6",
+          "bubble": {
+            "x": 24,
+            "y": 50,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "기린이 기다란 목을 쭉 뻗고 하늘을 바라봐요.",
+          "audio": "voice/p2-2.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "내 눈에는 보여! 저기 높이높이 날아갔어!",
+          "audio": "voice/p2-3.mp3",
+          "bubble": {
+            "x": 68,
+            "y": 17,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 마음이 두근두근했어요. 풍선은 어디까지 갔을까요?",
+          "audio": "voice/p2-4.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 힘껏 걸어가다 느릿느릿 낙타를 만났어요.",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "낙타야, 내 풍선 못 봤니?",
+          "audio": "voice/p3-1.mp3?v=6",
+          "bubble": {
+            "x": 22,
+            "y": 44,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "big",
+          "text": "음… 글쎄에… 나는… 못 봤는데… 같이… 찾아… 줄게.",
+          "audio": "voice/p3-2.mp3",
+          "bubble": {
+            "x": 60,
+            "y": 36,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "낙타가 곁에 서 주니 코끼리는 마음이 든든했어요.",
+          "audio": "voice/p3-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "둘이 걸어가는데 나무 위에서 다람쥐가 쪼르르 내려다봐요. 도토리 두 개를 꼭 안고 있네요.",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "다람쥐야, 내 풍선 봤어?",
+          "audio": "voice/p4-1.mp3?v=6",
+          "bubble": {
+            "x": 15,
+            "y": 26.5,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "small",
+          "text": "도토리 두 개는 있는데, 풍선은 없어!",
+          "audio": "voice/p4-2.mp3",
+          "bubble": {
+            "x": 61,
+            "y": 16,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 조금 시무룩해졌어요. 그래도 포기하지 않았어요.",
+          "audio": "voice/p4-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "이번에는 사자가 살금살금 수풀 속을 살펴보고 있었어요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "사자야, 내 풍선 봤어?",
+          "audio": "voice/p5-1.mp3?v=6",
+          "bubble": {
+            "x": 29,
+            "y": 24.5,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "big",
+          "text": "어흥! 수풀 속에도 없어. 풍선은 어디에 숨었을까?",
+          "audio": "voice/p5-2.mp3",
+          "bubble": {
+            "x": 64,
+            "y": 26.5,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "모두 두리번두리번 풍선을 찾았어요. 그런데 저 멀리에서 하마가 하품을 해요.",
+          "audio": "voice/p5-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 하마에게 달려갔어요.",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "하마야, 하마야! 내 풍선 봤어?",
+          "audio": "voice/p6-1.mp3?v=6",
+          "bubble": {
+            "x": 30,
+            "y": 28.5,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "big",
+          "text": "하아암… 졸려… 어라? 저기 나무 위에 뭐가 걸려 있어!",
+          "audio": "voice/p6-2.mp3",
+          "bubble": {
+            "x": 52,
+            "y": 23,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "elephant",
+          "text": "와! 내 풍선이다!",
+          "audio": "voice/p6-3.mp3?v=6",
+          "bubble": {
+            "x": 30,
+            "y": 28.5,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "그런데 풍선은 너무너무 높이 걸려 있었어요.",
+          "audio": "voice/p6-4.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 커다란 코를 쭉! 쭉! 뻗었지만 닿지 않아요. 그때 기린이 소리쳤어요.",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "조금만 더! 코끼리야, 힘내!",
+          "audio": "voice/p7-1.mp3",
+          "bubble": {
+            "x": 33,
+            "y": 22.6,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 있는 힘껏 코를 뻗어 쏙! 풍선 끈을 잡았어요.",
+          "audio": "voice/p7-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "8.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "풍선을 되찾은 코끼리는 웃음이 활짝 피었어요. 친구들도 나란히 서서 하하하 웃었어요.",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "친구들아, 도와줘서 고마워! 너희가 최고야!",
+          "audio": "voice/p8-1.mp3?v=6",
+          "bubble": {
+            "x": 45,
+            "y": 36,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "빨간 풍선이 하늘 높이 반짝, 모두의 마음도 둥실둥실 떠올랐어요.",
+          "audio": "voice/p8-2.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "consonant-2",
+  "title": "바다로 가요",
+  "series": "자음편",
+  "level": 2,
+  "ages": "4~6세",
+  "cover": "1.webp",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "바다를 제일 먼저 본 친구는 누구였지?",
+      "page": 1
+    },
+    {
+      "text": "펭귄이 걸음이 느려서 속상했을 때, 치타는 어떻게 했어?",
+      "page": 6
+    },
+    {
+      "text": "친구와 같이 하면 뭐가 더 좋을까?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "어느 맑은 날, 미어캣이 바위 위에 올라가 말똥말똥 먼 곳을 바라봐요.",
+          "audio": "voice/p1-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "우와! 저기 푸른 바다가 보여! 반짝반짝 빛나!",
+          "audio": "voice/p1-1.mp3",
+          "bubble": {
+            "x": 62,
+            "y": 23,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "소식을 들은 친구들은 가슴이 콩닥콩닥 뛰었어요.",
+          "audio": "voice/p1-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "반달곰이 제일 먼저 두 팔을 번쩍 들었어요.",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "얘들아, 우리 바다에 가자! 점심은 내가 싸 갈게!",
+          "audio": "voice/p2-1.mp3",
+          "bubble": {
+            "x": 59.5,
+            "y": 20,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "반달곰이 부지런히 밥을 싸요. 가슴의 반달 무늬도 반짝반짝 빛나요.",
+          "audio": "voice/p2-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "이제 바다로 출발! 조랑말은 저벅저벅, 조심조심 걸어가요.",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "그런데 길에 돌멩이가 있네요!",
+          "audio": "voice/p3-1.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "어이쿠, 돌멩이다! 조심조심, 한 발짝, 두 발짝!",
+          "audio": "voice/p3-2.mp3",
+          "bubble": {
+            "x": 64.7,
+            "y": 24,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "조랑말은 돌멩이를 폴짝 넘고 다시 씩씩하게 걸어갔어요.",
+          "audio": "voice/p3-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그때 치타가 착착착, 쌩쌩 달려왔어요.",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "내가 제일 먼저 도착할 거야! 모두 따라와 봐!",
+          "audio": "voice/p4-1.mp3",
+          "bubble": {
+            "x": 69,
+            "y": 30.5,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "치타는 어느새 저만치 앞서갔어요.",
+          "audio": "voice/p4-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "이번에는 타조가 튼튼한 다리로 타닥타닥 달려가요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "나도 빨라! 타닥타닥타닥!",
+          "audio": "voice/p5-1.mp3",
+          "bubble": {
+            "x": 50.6,
+            "y": 20,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "타조도 으쓱! 어깨를 쭉 폈어요.",
+          "audio": "voice/p5-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그런데 펭귄은 뒤뚱뒤뚱 천천히 걸어요. 친구들이 자꾸 앞서가요.",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "얘들아, 나도 같이 가! 나는 걸음이 느려.",
+          "audio": "voice/p6-1.mp3",
+          "bubble": {
+            "x": 15,
+            "y": 37.5,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "펭귄은 마음이 시무룩해졌어요. 그때, 먼저 달려가던 치타가 돌아와요.",
+          "audio": "voice/p6-2.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "혼자 달리니까 심심했어! 우리 같이 걷자!",
+          "audio": "voice/p6-3.mp3",
+          "bubble": {
+            "x": 74.4,
+            "y": 27,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "친구들이 펭귄과 발을 맞춰 걸어요. 펭귄의 얼굴에 웃음이 활짝 피었어요.",
+          "audio": "voice/p6-4.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "드디어 바다예요! 펭귄이 펄쩍펄쩍 뛰어요. 하나, 둘, 셋! 풍덩!",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "야호! 신난다!",
+          "audio": "voice/p7-1.mp3",
+          "bubble": {
+            "x": 47.6,
+            "y": 20,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "물방울이 반짝반짝 하늘로 튀어 올랐어요.",
+          "audio": "voice/p7-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "8.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "친구들도 모두 바다에 풍덩! 실컷 놀고 나니 배가 꼬르륵 울렸어요.",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "모래밭에 돗자리를 펴고, 반달곰이 싸 온 밥을 나눠 먹어요.",
+          "audio": "voice/p8-1.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "냠냠, 같이 먹으니까 더 맛있다!",
+          "audio": "voice/p8-2.mp3",
+          "bubble": {
+            "x": 41,
+            "y": 15,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "함께 오니 바다가 더 반짝반짝 빛났어요.",
+          "audio": "voice/p8-3.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": "consonant-3",
+  "title": "숲속 음악회",
+  "series": "자음편",
+  "level": 3,
+  "ages": "4~6세",
+  "cover": "1.webp",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "라마는 왜 친구들을 불렀을까?",
+      "page": 1
+    },
+    {
+      "text": "비가 올 때 쌍봉낙타는 어떻게 했어?",
+      "page": 7
+    },
+    {
+      "text": "음악회에서 너는 어떤 소리를 내고 싶어?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "높은 산 아래에서 라마가 랄랄랄 노래해요.",
+          "audio": "voice/p1-0.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "랄랄랄~ 노래하니 신나! 그런데 혼자는 조금 심심하네. 친구들을 불러서 숲속 음악회를 열자!",
+          "audio": "voice/p1-1.mp3",
+          "bubble": {
+            "x": 40.5,
+            "y": 30.5,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "라마는 두근두근 친구들을 기다렸어요. 누가 올까요?",
+          "audio": "voice/p1-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그때 뻐꾸기가 빠르게 날아와요. 뻐꾹뻐꾹!",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "라마야, 나도 같이 노래할래!",
+          "audio": "voice/p2-1.mp3",
+          "bubble": {
+            "x": 64,
+            "y": 13,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "라마는 반가워서 활짝 웃었어요.",
+          "audio": "voice/p2-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "이번에는 찌르레기가 팔랑팔랑 날아와 나뭇가지에 앉아요.",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "찌르르, 찌르르! 내 목소리는 맑은 휘파람이야!",
+          "audio": "voice/p3-1.mp3",
+          "bubble": {
+            "x": 29.8,
+            "y": 14.6,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "맑은 휘파람 소리가 숲속에 퍼졌어요.",
+          "audio": "voice/p3-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그때 어디선가 딱딱딱 소리가 들려요. 딱따구리가 나무를 두드려요.",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "딱딱딱, 둥둥! 북은 내가 맡을게!",
+          "audio": "voice/p4-1.mp3",
+          "bubble": {
+            "x": 42.8,
+            "y": 26.6,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "멋진 북소리에 모두 어깨가 들썩들썩했어요.",
+          "audio": "voice/p4-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "꽃밭에서는 꽃사슴이 깡충깡충 춤을 춰요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "나는 노래는 못 해도 춤은 잘 춰! 깡충깡충!",
+          "audio": "voice/p5-1.mp3",
+          "bubble": {
+            "x": 40.6,
+            "y": 22.6,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "꽃사슴이 빙글빙글 돌자 꽃잎이 살랑살랑 흔들렸어요.",
+          "audio": "voice/p5-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그런데 앗! 해가 쨍쨍한데 비가 내려요. 여우비예요!",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "여우가 요리조리 뛰어와요.",
+          "audio": "voice/p6-1.mp3"
+        },
+        {
+          "speaker": "small",
+          "text": "으악, 비다! 꼬리가 다 젖겠어! 어디로 숨으면 좋을까?",
+          "audio": "voice/p6-2.mp3",
+          "bubble": {
+            "x": 55,
+            "y": 20,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "여우는 깜짝 놀라 두리번두리번했어요. 어디로 가면 좋을까요?",
+          "audio": "voice/p6-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그때 쌍봉낙타가 싸박싸박 걸어와요.",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "이쪽으로 와! 내 옆에 숨자!",
+          "audio": "voice/p7-1.mp3",
+          "bubble": {
+            "x": 48.4,
+            "y": 12,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "친구들이 쌍봉낙타 옆으로 쏙 모여요. 커다란 몸 아래는 포근하고 따뜻해요.",
+          "audio": "voice/p7-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "8.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "비가 그치고 무지개가 떴어요! 찌르레기가 하늘로 쭉 날아올라요.",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "big",
+          "text": "자, 이제 숲속 음악회를 시작하자!",
+          "audio": "voice/p8-1.mp3",
+          "bubble": {
+            "x": 33,
+            "y": 34.6,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "랄랄랄, 뻐꾹뻐꾹, 딱딱딱 둥둥! 모두 함께 노래해요.",
+          "audio": "voice/p8-2.mp3"
+        },
+        {
+          "speaker": "narrator",
+          "text": "숲속에 신나는 음악이 가득 울려 퍼졌어요. 라마는 이제 조금도 심심하지 않았어요.",
+          "audio": "voice/p8-3.mp3"
+        }
+      ]
+    }
+  ]
+}
