@@ -227,7 +227,7 @@ function breakAtSentences(el) {
 
 function showBubble(clip, index) {
   const tallSpeakers = new Set(["big", "giraffe", "brachio", "ptera", "trex"]);
-  const at = clip.bubble ?? { x: clip.speaker === "elephant" ? 24 : 76, y: tallSpeakers.has(clip.speaker) ? 46 : 66, tail: "down" };
+  const at = clip.bubble ?? { x: clip.speaker === "elephant" ? 24 : 76, y: tallSpeakers.has(clip.speaker) ? 42 : 54, tail: "down" };
   // 같은 캐릭터(거의 같은 자리)가 다시 말하면, 그 캐릭터의 앞 말풍선은 새 말로 바꾼다
   bubbles = bubbles.filter((bubble) => {
     const same = at && bubble.at
@@ -280,6 +280,7 @@ function splitSentences(text) {
 const silentMs = (text) => clamp(text.length * SILENT_MS_PER_CHAR, SILENT_MIN_MS, SILENT_MAX_MS);
 
 function showCaption(text, index) {
+  text = text.trim().replace(/^[“"‘]/u, "").replace(/[”"’]$/u, "");
   els.lines.replaceChildren(createLine({ speaker: NARRATOR, text }, index));
   els.lines.hidden = false;
   breakAtSentences(els.lines.firstElementChild);
@@ -406,11 +407,8 @@ function drawPage() {
     els.lines.replaceChildren(); // 한 줄씩 보기: 읽을 때 한 문장씩 채운다
     els.lines.hidden = true;
   } else {
-    const narrations = current.clips
-      .map((clip, index) => ({ clip, index }))
-      .filter(({ clip }) => clip.speaker === NARRATOR);
-    els.lines.replaceChildren(...narrations.map(({ clip, index }) => createLine(clip, index)));
-    els.lines.hidden = narrations.length === 0;
+    els.lines.replaceChildren();
+    els.lines.hidden = true;
   }
   clearBubbles();
   els.count.textContent = `${page + 1} / ${book.pages.length}`;
